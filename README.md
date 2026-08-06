@@ -39,6 +39,21 @@ El proyecto nació como un experimento de aprendizaje y creció hasta convertirs
 
 ---
 
+## Estado del desarrollo
+
+| Frente | Estado | Detalle |
+|--------|--------|---------|
+| 🎬 Acto I (tutorial, Valkar) | ✅ Terminado | Narrativa y timeline cerrados; queda producción de assets y bugs semi-críticos |
+| 🗺️ Acto II — Nyru | ✅ Narrativa completa | 10 fases detalladas, lista para producción técnica |
+| 🗺️ Acto II — Cartago | ✅ Narrativa completa | 7 fases detalladas, con 2 decisiones de canon pendientes |
+| 🗺️ Acto II — Shihima | ⏳ Esqueleto | Personajes y localizaciones definidos, narrativa sin escribir |
+| 🎬 Acto III | ⏳ Sin escribir | Ganchos identificados (Las Vías Cortadas, dragón de la Oscuridad, desenlace) |
+| ⚙️ Generación procedural de terreno | ⏳ Prioridad técnica actual | Bloqueador principal para producir el resto de regiones |
+
+> Ver el detalle completo — huecos de canon, pendientes técnicos agrupados por área y hoja de ruta — en la [bitácora del 06 agosto 2026](bitacoras/2026-08-06-estado-del-proyecto.md), y la arquitectura de código en [`docs/arquitectura/`](docs/arquitectura/README.md).
+
+---
+
 ## Sistemas principales
 
 ### 🐉 Sistema de Dragones
@@ -139,7 +154,7 @@ eteria-world-docs/
 │
 ├── docs/
 │   ├── assets/                 ← Screenshots, GIFs, renders
-│   ├── arquitectura/           ← Diagramas de sistemas (Mermaid)
+│   ├── arquitectura/           ← Patrón singleton, jerarquía de clases, convenciones (Mermaid)
 │   ├── rendimiento/            ← Análisis de GPU, draw calls, LOD, profiler
 │   ├── shaders/                ← Documentación de cada shader
 │   ├── ui-ux/                  ← Sistema canvas mixto, diseño de pantallas
